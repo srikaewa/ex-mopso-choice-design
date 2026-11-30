@@ -51,7 +51,7 @@ Probability balance, dominance and realism are **proxies**, not empirically vali
 
 ## Citation
 
-Srikaew, A., Charoentham, N., Meeyai, S., and Simalorit, C. (2026). *Pareto-based Multi-Objective Particle Swarm Optimization for Transportation Mode Choice Experimental Designs.* Manuscript submitted to the Journal of Choice Modelling [publication details to be updated].
+Srikaew, A., Charoentham, N., Meeyai, S., and Simalorit, C. (2026). *Pareto-based Multi-Objective Particle Swarm Optimization for Transportation Mode Choice Experimental Designs.* Manuscript prepared for the Journal of Choice Modelling; publication details forthcoming.
 
 ## License
 
